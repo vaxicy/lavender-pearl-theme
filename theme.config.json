@@ -1,0 +1,91 @@
+{
+  "slug": "lavender-pearl-theme",
+  "name": "Lavender Pearl Theme",
+  "version": "1.0.0",
+  "description": "A soft lavender and pearl Chrome theme with a deep plum anchor and a blush accent.",
+  "store_description": "Lavender Pearl is a soft Chrome theme with a deep plum frame, a lavender toolbar and a pearl-white New Tab Page. Deep lavender ink keeps tabs, bookmarks and icons easy to read, with blush buttons and a muted lilac accent. Solid colors only, no wallpaper.",
+  "overview": "Lavender Pearl is a quiet lavender-and-pearl palette: a deep plum frame anchors the window, a pale lavender toolbar softens the chrome, and a pearl-white page keeps the New Tab Page calm and readable.",
+  "github": {
+    "slug": "vaxicy/lavender-pearl-theme",
+    "description": "A soft lavender and pearl Chrome theme with a deep plum anchor and a blush accent."
+  },
+  "manifest": {
+    "theme": {
+      "colors": {
+        "frame": [98, 74, 114],
+        "frame_inactive": [124, 99, 140],
+        "toolbar": [200, 182, 226],
+        "tab_text": [74, 58, 90],
+        "tab_background_text": [248, 244, 240],
+        "tab_background_text_inactive": [243, 203, 221],
+        "bookmark_text": [74, 58, 90],
+        "toolbar_text": [74, 58, 90],
+        "toolbar_button_icon": [74, 58, 90],
+        "omnibox_background": [255, 255, 255],
+        "omnibox_text": [74, 58, 90],
+        "ntp_background": [248, 244, 240],
+        "ntp_text": [74, 58, 90],
+        "ntp_link": [98, 74, 114],
+        "ntp_header": [169, 140, 195],
+        "button_background": [243, 203, 221],
+        "button_background_secondary": [169, 140, 195]
+      },
+      "properties": {
+        "ntp_logo_alternate": 1,
+        "ntp_single_row_shortcuts": true
+      },
+      "color_scheme": "light",
+      "default_color_scheme": "light"
+    }
+  },
+  "palette": [
+    {"name": "Plum", "hex": "#624A72", "role": "Frame", "ink": "#F8F4F0"},
+    {"name": "Lavender", "hex": "#C8B6E2", "role": "Toolbar", "ink": "#4A3A5A"},
+    {"name": "Pearl", "hex": "#F8F4F0", "role": "New Tab page", "ink": "#4A3A5A"},
+    {"name": "Blush", "hex": "#F3CBDD", "role": "Buttons", "ink": "#4A3A5A"},
+    {"name": "Lilac", "hex": "#A98CC3", "role": "Accent", "ink": "#F8F4F0"},
+    {"name": "Deep Ink", "hex": "#4A3A5A", "role": "Text", "ink": "#F8F4F0"}
+  ],
+  "logo": {
+    "selected": "01",
+    "tokens": {},
+    "candidates": []
+  },
+  "screenshot": {
+    "source": "C:/Users/16704/AppData/Local/CodeBuddyExtension/Data/29778d92-91e1-4369-8953-0334b572f040/VSCode/29778d92-91e1-4369-8953-0334b572f040/history/6cfb7f1180b01726ebbfa63c1a1ebb5b/a3bd5688444547ec8c319bce5b6438f5/assets/image.035ff30034.png",
+    "size": [1080, 645],
+    "redactions": [
+      {"rect": [840, 0, 972, 30], "fill": "frame"},
+      {"line": [840, 31, 972, 31], "fill_pixel": [400, 31]},
+      {"rect": [755, 36, 1055, 64], "fill": "toolbar"},
+      {"rect": [32, 66, 620, 95], "fill": "toolbar"}
+    ],
+    "avatar_row_fill": {
+      "source_x": 1030,
+      "y_range": [108, 132],
+      "target_x_range": [1044, 1066]
+    },
+    "output_size": [1280, 800],
+    "fit": "stretch"
+  },
+  "store_assets": {
+    "background": "#F0EAE2",
+    "intro_kicker": "A QUIET LAVENDER MOMENT",
+    "intro_title": "Lavender Pearl Theme",
+    "intro_subtitle": "Deep plum, pale lavender and a pearl-white page.",
+    "intro_footer": "Native Chrome interface · Solid colors · No wallpaper required",
+    "small": {
+      "title": "Lavender Pearl",
+      "copy": "A quieter lavender browser.",
+      "kicker": "CHROME THEME"
+    },
+    "wide": {
+      "title": "Lavender<br>Pearl",
+      "copy": "Deep plum frame. Pale lavender toolbar.<br>A calm pearl page.",
+      "kicker": "CHROME THEME"
+    }
+  },
+  "paths": {
+    "upload_zip": "D:/迅雷下载/vibe coding/lavender-pearl-theme-1.0.0.zip"
+  }
+}

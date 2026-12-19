@@ -1,0 +1,36 @@
+{
+  "manifest_version": 3,
+  "version": "1.0.0",
+  "name": "Lavender Pearl Theme",
+  "description": "A soft lavender and pearl Chrome theme with a deep plum anchor and a blush accent.",
+  "icons": {
+    "128": "logo/logo.png"
+  },
+  "theme": {
+    "colors": {
+      "frame":                        [98, 74, 114],
+      "frame_inactive":               [124, 99, 140],
+      "toolbar":                      [200, 182, 226],
+      "tab_text":                     [74, 58, 90],
+      "tab_background_text":          [248, 244, 240],
+      "tab_background_text_inactive": [243, 203, 221],
+      "bookmark_text":                [74, 58, 90],
+      "toolbar_text":                 [74, 58, 90],
+      "toolbar_button_icon":          [74, 58, 90],
+      "omnibox_background":           [255, 255, 255],
+      "omnibox_text":                 [74, 58, 90],
+      "ntp_background":               [248, 244, 240],
+      "ntp_text":                     [74, 58, 90],
+      "ntp_link":                     [98, 74, 114],
+      "ntp_header":                   [169, 140, 195],
+      "button_background":            [243, 203, 221],
+      "button_background_secondary":  [169, 140, 195]
+    },
+    "properties": {
+      "ntp_logo_alternate":       1,
+      "ntp_single_row_shortcuts": true
+    },
+    "color_scheme": "light",
+    "default_color_scheme": "light"
+  }
+}

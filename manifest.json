@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "version": "1.0.0",
   "name": "Lavender Pearl Theme",
-  "description": "A soft lavender and pastel-pink Chrome theme with a deep plum anchor and a blush accent.",
+  "description": "A soft lavender and pearl Chrome theme with a deep plum anchor and a blush accent.",
   "icons": {
     "128": "logo/logo.png"
   },
@@ -19,7 +19,7 @@
       "toolbar_button_icon":          [74, 58, 90],
       "omnibox_background":           [255, 255, 255],
       "omnibox_text":                 [74, 58, 90],
-      "ntp_background":               [252, 234, 243],
+      "ntp_background":               [248, 244, 240],
       "ntp_text":                     [74, 58, 90],
       "ntp_link":                     [98, 74, 114],
       "ntp_header":                   [169, 140, 195],
